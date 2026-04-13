@@ -1,0 +1,13 @@
+{
+  "asset_id": "slimes_gallery_scrapped:and_the_universe_said_i_love_you",
+  "width": 2,
+  "height": 3,
+  "author": {
+    "color": "gray",
+    "translate": "painting.slimes_gallery_scrapped.and_the_universe_said_i_love_you.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.slimes_gallery_scrapped.and_the_universe_said_i_love_you.title"
+  }
+}

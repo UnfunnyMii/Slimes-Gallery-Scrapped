@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "slimes_gallery_scrapped:item/painting/tropical_fih"
+  }
+}

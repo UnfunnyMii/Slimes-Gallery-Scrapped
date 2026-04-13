@@ -1,0 +1,13 @@
+{
+  "asset_id": "slimes_gallery_scrapped:darkness",
+  "width": 2,
+  "height": 2,
+  "author": {
+    "color": "gray",
+    "translate": "painting.slimes_gallery_scrapped.darkness.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.slimes_gallery_scrapped.darkness.title"
+  }
+}

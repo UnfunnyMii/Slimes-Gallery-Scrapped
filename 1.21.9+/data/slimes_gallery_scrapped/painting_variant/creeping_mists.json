@@ -1,0 +1,13 @@
+{
+  "asset_id": "slimes_gallery_scrapped:creeping_mists",
+  "width": 1,
+  "height": 1,
+  "author": {
+    "color": "gray",
+    "translate": "painting.slimes_gallery_scrapped.creeping_mists.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.slimes_gallery_scrapped.creeping_mists.title"
+  }
+}
