@@ -1,12 +1,13 @@
-![scrapped_logo](https://cdn.modrinth.com/data/cached_images/02b0069cd4ca2d117b085ced8d5e3e227a4c3e3d.png)
+![scrapped_logo](https://cdn.modrinth.com/data/cached_images/d92a63715d0cd17e38b9a956fc5f729ed131fbbb_0.webp)
 
-This addon to [Slime's Gallery](https://modrinth.com/datapack/slimes-gallery) adds 8 (as of now) additional scrapped paintings that were initially planned or removed from the main mod. 
-The mod itself will be updated when more paintings are scrapped while looking good enough to be in this.
+**This mod has been discontinued as we've changed our plans on how scrapped paintings are handled! For now you can check out the regular mod.**
 
-**Anyways Join My discord :)**
+This addon to [Slime's Gallery](https://modrinth.com/datapack/slimes-gallery) added 8 additional scrapped paintings that were initially planned or removed from the main mod. 
+
+**Anyways consider joining My discord :)**
 
 [https://discord.com/invite/5zMFcStp7d](https://discord.com/invite/5zMFcStp7d)
 
-**Have a preview of all scrapped paintings picked to be in this mod as of now.**
+**Have a preview of all scrapped paintings that were picked to be in this mod.**
 
-![scrapped_lol](https://cdn.modrinth.com/data/cached_images/30337fcc2e36f876f513e95ba567b775898ee637.png)
+![scrapped_lol](https://cdn.modrinth.com/data/cached_images/97ebd12d1b823c3dd33efc253724a2ebff85e4e2.png)
